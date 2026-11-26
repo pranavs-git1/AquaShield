@@ -17,10 +17,10 @@ def _ph_risk(ph):
 
 
 def _tds_risk(tds):
-    if tds <= 400:
+    if tds <= 300:
         return 0.0
     if tds <= 600:
-        return _clamp((tds - 400) / 300 * 50, 0, 50)
+        return _clamp((tds - 300) / 300 * 50, 0, 50)
     return _clamp(50 + (tds - 600) / 400 * 50, 0, 100)
 
 
